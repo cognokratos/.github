@@ -42,9 +42,9 @@ Agent loops, typed tools, MCP capability boundaries, grounding, guardrails, eval
 
 > **Core lesson:** Intelligence does not imply authority.
 
-The same architecture is built twice: on [`main`](https://github.com/cognokratos/simple-agent-template/tree/main) with NVIDIA NeMo Agent Toolkit, the canonical production reference, and on [`rust-agent`](https://github.com/cognokratos/simple-agent-template/tree/rust-agent) in Rust on Rig, a comparative learning implementation. Neither is presented as universally better; comparing them separates architectural properties from framework conveniences. *Can you still recognise the architecture after replacing the framework?*
+The canonical implementation on [`main`](https://github.com/cognokratos/simple-agent-template/tree/main) is written in Rust on [Rig](https://github.com/0xPlaygrounds/rig). It was first built on NVIDIA NeMo Agent Toolkit. That implementation is deprecated and frozen at the tag [`nat-1.9-final`](https://github.com/cognokratos/simple-agent-template/tree/nat-1.9-final); the branch [`legacy/nat`](https://github.com/cognokratos/simple-agent-template/tree/legacy/nat) points at the same commit. It is not maintained. Replacing the framework moved no trust boundary. *Can you still recognise the architecture after replacing the framework?*
 
-[Learning path](https://github.com/cognokratos/simple-agent-template/blob/main/docs/LEARNING-PATH.md) · [Book, Part I](https://book.cognokratos.com/part-1/introduction.html) · [NAT and Rig compared](https://book.cognokratos.com/part-1/rig-rust.html)
+[Learning path](https://github.com/cognokratos/simple-agent-template/blob/main/docs/LEARNING-PATH.md) · [Book, Part I](https://book.cognokratos.com/part-1/introduction.html) · [Framework replacement](https://book.cognokratos.com/part-1/rig-rust.html)
 
 ### II · Durable Agent Runtime Engineering — [`Σοφός Agent`](https://github.com/cognokratos/sophos-agent)
 

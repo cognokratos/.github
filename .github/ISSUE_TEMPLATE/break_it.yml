@@ -1,0 +1,70 @@
+name: Break it
+description: A challenge to an architectural assumption, in the six points the contributing guide asks for.
+title: "Break it: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reference architectures are propositions, not doctrine. A strong contribution does not need to agree with the current design.
+
+        File this on the repository whose assumption you are challenging. Use the six points below. A demonstrated weakness is a valuable educational contribution.
+
+        If the report includes a working attack against a system that holds real secrets or real funds, stop and follow the security policy instead. Do not paste secrets.
+  - type: dropdown
+    id: laboratory
+    attributes:
+      label: What you are challenging
+      options:
+        - This repository
+        - simple-agent-template (Part I)
+        - sophos-agent (Part II)
+        - etf-research-agent (Part III)
+        - arktos-wallet (Part IV)
+        - tauros-revenue (Part V)
+        - A claim in the book, the foundation, or the curriculum map
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: assumption
+    attributes:
+      label: 1. The assumption you are challenging
+      description: State the assumption as the project states it, and where.
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 2. The scenario in which it fails
+      description: The concrete case. Name the actor and the action.
+    validations:
+      required: true
+  - type: textarea
+    id: consequence
+    attributes:
+      label: 3. The consequence of that failure
+      description: What becomes possible, or what guarantee is lost.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 4. Evidence or a reproducible experiment
+      description: A test, runnable code, a command and its output, a trace, a failure case, or a threat model. Paste the output. Do not paste secrets.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 5. The alternative design you propose
+      description: If you do not have one yet, say what is still unknown. Do not invent a fix you have not inspected.
+    validations:
+      required: true
+  - type: textarea
+    id: trust-model
+    attributes:
+      label: 6. How the alternative changes the trust model and trade-offs
+      description: Actors, assets, authority, trust boundaries, failure modes, and what the alternative deliberately does not solve. If two designs have a real trade-off, document the disagreement.
+    validations:
+      required: true

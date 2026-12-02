@@ -1,0 +1,91 @@
+name: Lab proposal
+description: A research question or discussion/RFC for a missing competency or a new curriculum track.
+title: "RFC: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is the discussion/RFC stage in the track lifecycle:
+
+        **Research question → discussion/RFC → experiment → reference implementation → learning track → curriculum integration**
+
+        File it on [cognokratos/.github](https://github.com/cognokratos/.github), not on a single laboratory, unless the proposal is only an extension of that laboratory. This issue is the discussion/RFC stage. Do not wait for a GitHub Discussion.
+
+        A new track starts with a question, not with a technology. An experiment or a reference implementation is a later pull request, after the question, the trust boundaries, and what would count as evidence have been stated here.
+
+        Not every useful experiment needs to become an official track.
+  - type: checkboxes
+    id: starting-point
+    attributes:
+      label: Starting point
+      options:
+        - label: This starts from an engineering question the current curriculum does not answer, not from a framework, a chain, or a feature I want a demo of.
+          required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: The engineering problem, in one question.
+      placeholder: How can an agent sign a transaction without receiving unrestricted key control?
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Why the existing curriculum does not answer it
+      description: Name the part, laboratory, or competency that comes closest, and where it stops.
+    validations:
+      required: true
+  - type: textarea
+    id: actors
+    attributes:
+      label: Actors, assets, capabilities, and authority
+      description: Who participates, what is being protected, what each actor can cause, and who may decide.
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Trust boundaries
+      description: Which component would be trusted for what, and which decisions must stay deterministic.
+    validations:
+      required: true
+  - type: textarea
+    id: approaches
+    attributes:
+      label: Candidate approaches
+      description: More than one, where you can see more than one. Technology follows the trust problem.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Major trade-offs
+      description: What each approach would give up. Preserve a real disagreement rather than erasing it for a single canonical answer.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What would constitute useful evidence
+      description: The smallest experiment, test, or failure case that would tell the curriculum something it does not already know.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Lifecycle stage of this issue
+      description: Most proposals open at discussion/RFC. Say so if you are only naming the question, or if you already have an experiment to point at.
+      options:
+        - Research question
+        - Discussion / RFC
+        - Experiment already exists
+    validations:
+      required: true
+  - type: textarea
+    id: relationship
+    attributes:
+      label: Relationship to the current curriculum
+      description: Which graduate competency this would add or change, and whether it extends an existing laboratory or needs its own track.
+    validations:
+      required: false

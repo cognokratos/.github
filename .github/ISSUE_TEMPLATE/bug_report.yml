@@ -1,0 +1,81 @@
+name: Bug report
+description: Broken behaviour, a failing check, or a curriculum claim that is broader than the code.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        File this on the repository that owns the code or the text.
+
+        A vulnerability is not a public bug report. Read the security policy first, and do not include exploit detail, secrets, or a working attack.
+
+        CognoKratos values claims that can be inspected. A command and its output, a failing test, or a trace is more useful than a summary.
+  - type: dropdown
+    id: laboratory
+    attributes:
+      label: Where
+      description: The repository this report is about. Choose "This repository" when you opened the issue on the project that owns the problem.
+      options:
+        - This repository
+        - simple-agent-template (Part I)
+        - sophos-agent (Part II)
+        - etf-research-agent (Part III)
+        - arktos-wallet (Part IV)
+        - tauros-revenue (Part V)
+        - .github (profile, foundation, curriculum, or contribution model)
+        - The book
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: Commit, tag, or branch. A floating branch name is not enough if the bug depends on a particular tree.
+      placeholder: main @ a02b536
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened
+      description: What the code or the documentation actually did.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: The behaviour or the claim you believe the project made.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A test, a command and its output, a trace, or the steps that reproduce it. Paste the output. Do not paste secrets.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: claim-kind
+    attributes:
+      label: What kind of claim is involved
+      description: Do not collapse these into one statement. Pick the closest.
+      options:
+        - Implemented behaviour
+        - Behaviour verified by a test
+        - Observed model behaviour
+        - Design target
+        - Roadmap item
+        - Speculative research direction
+        - A documented claim broader than the code
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: claim-gap
+    attributes:
+      label: If a claim is broader than the code
+      description: Name the sentence and the behaviour it overstates. The contribution is to narrow the claim or strengthen the implementation, not to paper over the mismatch.
+    validations:
+      required: false
