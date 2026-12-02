@@ -20,6 +20,18 @@ You can contribute by:
 - developing a new learning track;
 - improving the book's synthesis of the projects.
 
+## How to file it
+
+Repositories that do not define their own templates use these organization defaults.
+
+- **[Bug report](https://github.com/cognokratos/.github/issues/new?template=bug_report.yml)** — broken behaviour, a failing check, or a curriculum claim that is broader than the code. File it on the repository that owns the code or the text.
+- **[Break it](https://github.com/cognokratos/.github/issues/new?template=break_it.yml)** — a challenge to an architectural assumption, using the six points under [Challenge the architecture](#challenge-the-architecture). File it on the repository whose assumption you are challenging.
+- **[Lab proposal](https://github.com/cognokratos/.github/issues/new?template=lab_proposal.yml)** — a research question or discussion/RFC for a missing competency or a new track. File it here, on [cognokratos/.github](https://github.com/cognokratos/.github). That issue is the discussion/RFC stage. Do not open with a pull request that adds a track.
+
+A vulnerability is not a public bug report. Follow [SECURITY.md](SECURITY.md). The laboratories are educational reference architectures, not audited or certified products.
+
+Pull requests use the organization [pull request template](.github/PULL_REQUEST_TEMPLATE.md). Say whether the change is implemented behaviour, behaviour verified by a test, observed model behaviour, a design target, a roadmap item, or a speculative research direction.
+
 ## Start with evidence
 
 CognoKratos values claims that can be inspected.
@@ -50,6 +62,8 @@ If you believe an existing design is wrong or incomplete, explain:
 4. evidence or a reproducible experiment;
 5. the alternative design you propose;
 6. how the alternative changes the trust model and trade-offs.
+
+File this as a [Break it](https://github.com/cognokratos/.github/issues/new?template=break_it.yml) report on the repository whose assumption you are challenging.
 
 A demonstrated weakness is a valuable educational contribution.
 
@@ -119,6 +133,8 @@ Define the engineering problem and why the existing curriculum does not answer i
 ### Discussion / RFC
 
 Describe actors, assets, trust boundaries, candidate approaches, major trade-offs, and what would constitute useful evidence.
+
+File that description as a [lab proposal](https://github.com/cognokratos/.github/issues/new?template=lab_proposal.yml) on this repository. That issue is the discussion/RFC stage. Do not wait for a GitHub Discussion. An experiment or a reference implementation is a later pull request, after the question and the evidence have been stated.
 
 ### Experiment
 
@@ -221,7 +237,7 @@ Technical criticism is welcome. Personal attacks are not.
 
 Assume that contributors are trying to improve the shared body of knowledge. Challenge claims aggressively; treat people respectfully.
 
-The goal is not consensus at any cost. The goal is better engineering understanding.
+The [code of conduct](CODE_OF_CONDUCT.md) is that rule for the organization. The goal is not consensus at any cost. The goal is better engineering understanding.
 
 ## A contribution can change the curriculum
 

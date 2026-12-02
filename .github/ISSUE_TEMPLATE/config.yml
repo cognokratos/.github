@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security policy
+    url: https://github.com/cognokratos/.github/blob/main/SECURITY.md
+    about: The laboratories are educational reference architectures, not audited products. Do not put exploit detail in a public issue.
+  - name: Contributing guide
+    url: https://github.com/cognokratos/.github/blob/main/CONTRIBUTING.md
+    about: How a bug, a broken assumption, or a new track enters the curriculum, including the discussion/RFC stage.
